@@ -1,7 +1,7 @@
 Welcome to the DecReview wiki!
 
 
-### General Idea
+# General Idea
   Decentralized platform for reviewing everything you want, build on a tron network. By using Tron, in future, we can aviod
 paying for transactions by creating a massive frozen fund (or even a cluster of funds)
     Common workflow:
@@ -13,13 +13,13 @@ ategory and attaching pretty link to a picture from web (or upload to our fireba
 and deleting the current ones.
 
 
-    ### Base princips
+    # Base princips
     -Невмешательсво админов
     -главенствует блокчейн
     -...
 
 
-    ### Managers
+    # Managers
   -Могут модерировать, в том числе удалять первоначального менеджера (Если доступом завлядеют)
   -Устанавливают рейтинговые веса
   -Устанавливают минимальный вывод.
@@ -49,12 +49,12 @@ and deleting the current ones.
 админа менять рейтинги. Сначала простую-потом продвигать ее все дальше и дальше. Когда-то ее стравить на только что созданные отзывы
 
 
-    //Database
+    ##Database
  -Вся база является только индексионной-может быть пересчитана в любой момент времени. При этом на всякий случай держи бэкапы уже
 индексированных, чтобы быстро восстанавливать работу.
  -Создай индексирующую всю инфу с сайта БД, через которую будет легче искать и отображать контракты и настраивать рейтинг
 
-    //Common
+    ##Common
  -Оставил отзыв-оцени 1-2 еще, но только если больше 10 тотал. Красиво аргументируй-получить должны только реальные люди.
 А каждый левый голос может уменьшить скрытый рейтинг, и потом уведет в отрицательный баланс. Посмотреть какие хорошие-
 дело 30 секунд, а вам съэкономит кучу времени и поднимит рейтинг.
@@ -68,5 +68,5 @@ and deleting the current ones.
  
  
 
- 
+   ##OTHER
  -На сайте висеть кошелек для доната на развитие платформы
